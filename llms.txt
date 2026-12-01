@@ -1,39 +1,70 @@
 # Aryan Kumar Shah — Portfolio
 
-> Aryan Kumar Shah is a BCA student at MAKAUT, Kolkata, and an aspiring software developer. 40+ certificates, 15+ live open-source projects.
+> Aryan Kumar Shah is a BCA student (2026-2030) at Prajnanananda Institute of Technology & Management (PITM), MAKAUT, Kolkata, and an aspiring software developer. This portfolio lists 25+ projects (16 live sites), 35 certificates, and skills in Python, Java, C, C++, JavaScript, HTML, CSS, DSA, OOP, Git, GitHub, Linux and VS Code.
 
-- Author: Aryan Kumar Shah (aryancodes-dev) is a BCA student (2026-2030) at Prajnanananda Institute of Technology and Management (PITM), Kolkata, affiliated with MAKAUT, West Bengal, India. He is an aspiring software developer. Skills: Python, C, C++, Java, JavaScript, HTML, CSS, SQL, DSA, OOP, Git, GitHub, Linux, VS Code.
-- Website: https://aryancodes-dev.github.io/
-- GitHub repo: https://github.com/aryancodes-dev/aryancodes-dev.github.io
-- Free: yes. Sign-in: not required.
-- Last Updated: 28 Nov 2026
+Last updated: 1 Dec 2026
 
-## What it does
+## Pages
 
-Aryan Kumar Shah is a BCA student at MAKAUT, Kolkata, and an aspiring software developer. This portfolio shows his 15+ live open-source projects, 40+ certificates, and skills in Python, Java, C, C++, and JavaScript. Visitors can view his projects, download his resume, and find his GitHub, LinkedIn, and YouTube links. Everything is free to browse, with no sign-in needed.
+- [Home](https://aryancodes-dev.github.io/): Hero, About, Skills, 7 core projects, FAQ, Contact
+- [Projects](https://aryancodes-dev.github.io/projects.html): All 25+ projects — 7 core, 20 more live projects, in-progress work, coming next
+- [Certificates](https://aryancodes-dev.github.io/certificates.html): 35 certificates with their files
 
-## All websites by Aryan Kumar Shah
-- Portfolio: https://aryancodes-dev.github.io/ — Aspiring Software Developer, projects, certificates, resume
-- Lofi PLAYBOOK: https://lofiplaybook.xyz — Hindi lofi, slowed + reverb songs (listen on YouTube)
-- AI Campus OS: https://aryancodes-dev.github.io/ai-campus-os/ — college notices, notes, study plan, PYQs, AI tutor
-- Pathfinder: https://aryancodes-dev.github.io/pathfinder/ — find the right official procedure for any task in India
-- StudySOS: https://aryancodes-dev.github.io/studysos/ — exam planner, PYQ trends, mock tests
-- ScamLens: https://aryancodes-dev.github.io/scamlens/ — check messages, links, jobs and payments for scams
-- LifeAdmin: https://aryancodes-dev.github.io/lifeadmin/ — step-by-step plans for Indian admin tasks
-- FindIt: https://aryancodes-dev.github.io/findit/ — find the right tool for a job, from 65 verified tools
-- OneClickFix: https://aryancodes-dev.github.io/oneclickfix/ — 25 one-click tools (PDF, image, text, developer, calculators)
-- FixMyScreen: https://aryancodes-dev.github.io/fixmyscreen/ — diagnose phone, laptop and tablet screen problems
-- FormReady: https://aryancodes-dev.github.io/formready/ — make photos, signatures and PDFs form-ready
-- ApplyRight: https://aryancodes-dev.github.io/applyright/ — check documents before submitting an application
-- Spam Email Classifier: https://aryancodes-dev.github.io/spam-email-classifier/ — Spam or Not Spam with confidence score
-- Translator App: https://aryancodes-dev.github.io/translator-app/ — translate English, Hindi, Bengali and more
-- Autocorrect Tool: https://aryancodes-dev.github.io/autocorrect-tool/ — fix spelling, double words, capitals
-- Tic-Tac-Toe with AI: https://aryancodes-dev.github.io/tic-tac-toe-ai/ — unbeatable Minimax AI, boards 3x3 to 15x15
-- Lumora: https://aryancodes-dev.github.io/Lumora/ — Lumora, cute bunny AI assistant (Project #01), browser AI assistant with a bunny mascot
-- Mochi: https://aryancodes-dev.github.io/simple-ai-chatbot/ — Mochi, your cute bunny AI chatbot (Project #01), teddy/bunny chatbot with its own name and mascot image
-- NoticeBandhu: https://aryancodes-dev.github.io/noticebandhu/ — college notices made simple
-- DryRun: https://aryancodes-dev.github.io/dryrun/ — paper-coding trainer for MAKAUT BCA C exams
-- CampusDesk: https://aryancodes-dev.github.io/campusdesk/ — Java student and marks manager (open source; downloadable local program, not a web app)
-- MyWorkProof: https://aryancodes-dev.github.io/myworkproof/ — local Python code-progress reporter (open source; downloadable local program, not a web app)
+## Core projects (7)
+
+- [ContextHop](https://github.com/aryancodes-dev/contexthop) — Carry an AI chat to any other model. Python CLI + Magic Prompt. Also on [PyPI](https://pypi.org/project/contexthop/).
+- [DryRun](https://aryancodes-dev.github.io/dryrun/) — Paper-coding trainer for MAKAUT BCA C exams. [GitHub](https://github.com/aryancodes-dev/dryrun)
+- [CampusDesk](https://github.com/aryancodes-dev/campusdesk) — Student & marks manager in pure Java.
+- [NoticeBandhu](https://aryancodes-dev.github.io/noticebandhu/) — College notices in simple English, Bengali and Hindi. [GitHub](https://github.com/aryancodes-dev/noticebandhu)
+- [MyWorkProof](https://github.com/aryancodes-dev/myworkproof) — Code process report, local only.
+- [AI Coding Mentor](https://aryancodes-dev.github.io/ai-coding-mentor/) — Learn to code with an AI mentor: level test, guided paths, mock tests, verified certificates. [GitHub](https://github.com/aryancodes-dev/ai-coding-mentor)
+- [AI Campus OS](https://aryancodes-dev.github.io/ai-campus-os/) — One place for Indian college life: notices, notes, study plan, AI tutor, attendance. [GitHub](https://github.com/aryancodes-dev/ai-campus-os)
+
+## More live projects
+
+- [FormSaathi AI](https://aryancodes-dev.github.io/formsaathi-ai/) — Voice-first AI assistant for government schemes, forms and documents, in 14 languages. [GitHub](https://github.com/aryancodes-dev/formsaathi-ai)
+- [ScamLens-Chakra](https://aryancodes-dev.github.io/ScamLens-Chakra/) — Check a message, link, job or payment against real scam patterns. Student Chakra edition. [GitHub](https://github.com/aryancodes-dev/ScamLens-Chakra)
+- [ScamLens](https://aryancodes-dev.github.io/scamlens/) — Scam checker with OCR for screenshots. [GitHub](https://github.com/aryancodes-dev/scamlens)
+- [ApplyRight](https://aryancodes-dev.github.io/applyright/) — Check documents before submitting an application. [GitHub](https://github.com/aryancodes-dev/applyright)
+- [FormReady](https://aryancodes-dev.github.io/formready/) — Make a photo, signature or PDF pass form requirements. [GitHub](https://github.com/aryancodes-dev/formready)
+- [LifeAdmin](https://aryancodes-dev.github.io/lifeadmin/) — Indian admin tasks as step-by-step plans with official links. [GitHub](https://github.com/aryancodes-dev/lifeadmin)
+- [FindIt](https://aryancodes-dev.github.io/findit/) — Find the right tool for a job from 65 verified tools. [GitHub](https://github.com/aryancodes-dev/findit)
+- [OneClickFix](https://aryancodes-dev.github.io/oneclickfix/) — 25 one-click tools in the browser. [GitHub](https://github.com/aryancodes-dev/oneclickfix)
+- [FixMyScreen](https://aryancodes-dev.github.io/fixmyscreen/) — Diagnose a screen problem and get guided fix steps. [GitHub](https://github.com/aryancodes-dev/fixmyscreen)
+- [Mochi](https://aryancodes-dev.github.io/simple-ai-chatbot/) — Bunny AI chatbot in the browser. [GitHub](https://github.com/aryancodes-dev/simple-ai-chatbot)
+- [Lofi PLAYBOOK](https://lofiplaybook.xyz/) — Midnight lofi music hub. [GitHub](https://github.com/aryancodes-dev/Lofi-PLAYBOOK)
+- [Pathfinder](https://github.com/aryancodes-dev/pathfinder) — Universal procedure finder for India.
+- [StudySOS](https://github.com/aryancodes-dev/studysos) — AI exam preparation platform.
+- [ReviseLens](https://github.com/aryancodes-dev/reviselens) — AR flashcards. [Devpost](https://devpost.com/software/reviselens)
+- [Lumora](https://aryancodes-dev.github.io/Lumora/) — Simple AI chatbot, no API key, works offline. [GitHub](https://github.com/aryancodes-dev/Lumora)
+- [Tic-Tac-Toe with AI](https://github.com/aryancodes-dev/tic-tac-toe-ai) — Unbeatable Minimax AI.
+- [Autocorrect](https://github.com/aryancodes-dev/autocorrect-tool) — Advanced autocorrect tool.
+- [Translator](https://github.com/aryancodes-dev/translator-app) — Translator app, 9 languages.
+- [Spam Email Classifier](https://github.com/aryancodes-dev/spam-email-classifier) — Spam score + reasons.
+- [own-backend](https://own-backend-lw05.onrender.com/) — Own Node.js + Express + SQLite backend for the 7 apps, live on Render. [GitHub](https://github.com/aryancodes-dev/own-backend)
+
+## In progress (repo not yet public — no link)
+
+- GHOSTLINE — VALORANT tactical scouting, Cloud9 x JetBrains hackathon.
+- C9 SKY CLUTCH — Event mini-game, Cloud9 x JetBrains hackathon.
+- EditPop — AI auto-captions Android app.
+
+## Coming next
+
+- AI WhatsApp Shop OS — run a whole shop on WhatsApp with AI.
+
+## Top certificates
+
+- Oracle Agentic AI Foundations Associate — 98%, 20 Nov 2026
+- Oracle AI Database Foundations Associate — 100%, 24 Nov 2026
+- freeCodeCamp Python Certification — 94% (47/50), 11 Nov 2026
+- Microsoft Foundational C# — 76/80, 9 Nov 2026
+- Harvard CS50P — Introduction to Programming with Python, 2026
+
+## Contact
+
+- Email: aryankumarshah05@gmail.com
 - GitHub: https://github.com/aryancodes-dev
 - LinkedIn: https://www.linkedin.com/in/aryan-kumar-shah-933222443
+- YouTube: https://www.youtube.com/@aryancodes_dev
+- X: https://x.com/aryancodes_dev

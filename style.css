@@ -37,7 +37,13 @@ nav.scrolled{background:rgba(10,12,17,.92);backdrop-filter:blur(12px);border-bot
 .logo{font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
 .nav-links{display:flex;gap:28px;font-size:.92rem;color:var(--mut);font-weight:500}
 .nav-links a{transition:color .2s}.nav-links a:hover{color:var(--txt)}
-@media(max-width:760px){.nav-links{display:none}}
+/* v8 FIX: navigation is NEVER hidden on phones. Links wrap to a second
+   row and stay tappable, so a visitor on a phone can always navigate. */
+@media(max-width:760px){
+  .nav-in{flex-wrap:wrap;height:auto;padding:12px 0 12px;gap:4px 18px}
+  .logo{font-size:.98rem}
+  .nav-links{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:.85rem}
+}
 
 header{padding:150px 0 0;position:relative}
 #glow{position:absolute;width:640px;height:640px;border-radius:50%;pointer-events:none;z-index:0;
@@ -208,6 +214,19 @@ a.chip:hover{border-color:rgba(110,139,255,.55);transform:translateY(-1px);color
   letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(110,139,255,.4);
   background:var(--acc-soft);border-radius:999px;padding:4px 12px}
 .subhead{font-size:1.35rem;font-weight:700;letter-spacing:-.02em;margin:64px 0 6px}
+/* v8: FAQ + live badges — dark panels only, normal flow, never white, never fixed. */
+.faq-list{margin-top:28px;display:grid;gap:14px}
+.faq-item{background:rgba(16,19,27,.82);border:1px solid var(--line);border-radius:var(--r);
+  padding:20px 24px}
+.faq-item summary{font-weight:600;font-size:1rem;cursor:pointer;list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:" +";color:var(--acc);font-weight:700}
+.faq-item[open ] summary::after{content:" \2013"}
+.faq-item p{color:var(--mut);font-size:.95rem;margin-top:8px}
+.badge-live{display:inline-block;align-self:flex-start;font-family:'JetBrains Mono',monospace;font-size:.68rem;
+  letter-spacing:.14em;text-transform:uppercase;color:#3fb97c;border:1px solid rgba(63,185,124,.45);
+  background:rgba(63,185,124,.10);border-radius:999px;padding:4px 12px}
+.last-updated{color:var(--mut);font-size:.88rem;margin-top:18px}
 
 .hack-strip{margin-top:32px;border:1px solid var(--line);border-radius:var(--r);padding:28px 30px;
   background:rgba(16,19,27,.82);display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
@@ -239,10 +258,4 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 34px}
   header,.page-head{padding-top:120px}
   .proj-card{padding:28px 22px}
   .edu-card{padding:24px 22px}
-  /* Mobile: keep animations beautiful but light — no lag on phones.
-     Aurora blobs stop drifting (static glow, less blur) and the hero
-     photo stops floating; rise/reveal/counters still run. */
-  .blob{animation:none;filter:blur(60px)}
-  .photo{animation:none}
-  .proj-card{animation:none}
 }
