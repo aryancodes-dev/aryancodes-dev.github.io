@@ -1,4 +1,4 @@
-// Portfolio v7 — shared by index.html, certificates.html, projects.html.
+// Portfolio v8.1 — shared by index.html, certificates.html, projects.html.
 // Blank-page fix: content is visible by default in CSS. This script only hides
 // .reveal elements AFTER load (html.js), reveals them on scroll, and forces
 // everything visible after 1.5s — so a JS/observer failure can never leave a blank page.
@@ -22,6 +22,13 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // v8.1: on phones (small width) and touch devices, animations are OFF —
+  // no fade/slide reveal, no counting numbers. Text is fully visible at once,
+  // so fast scrolling can never show faint, overlapping or half-counted text.
+  // Desktop keeps the animations.
+  var smallScreen = window.matchMedia('(max-width: 760px)').matches ||
+                    window.matchMedia('(pointer: coarse)').matches;
+
   // Soft glow follows the cursor in the hero (desktop pointers only).
   var glow = document.getElementById('glow');
   if (glow) {
@@ -38,7 +45,9 @@
   function revealAll() {
     reveals.forEach(function (el) { el.classList.add('in'); });
   }
-  if ('IntersectionObserver' in window) {
+  if (smallScreen) {
+    revealAll();
+  } else if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
@@ -62,7 +71,7 @@
   function animateCount(el) {
     var target = parseInt(el.getAttribute('data-target'), 10);
     var suffix = el.getAttribute('data-suffix') || '';
-    if (reduceMotion || !target) { el.textContent = target + suffix; return; }
+    if (reduceMotion || smallScreen || !target) { el.textContent = target + suffix; return; }
     var start = performance.now(), dur = 1400;
     function tick(now) {
       var p = Math.min((now - start) / dur, 1);
@@ -73,7 +82,9 @@
     requestAnimationFrame(tick);
   }
   var counts = Array.prototype.slice.call(document.querySelectorAll('.count'));
-  if ('IntersectionObserver' in window) {
+  if (smallScreen) {
+    counts.forEach(animateCount);
+  } else if ('IntersectionObserver' in window) {
     var cio = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {

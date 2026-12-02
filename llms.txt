@@ -1,8 +1,8 @@
 # Aryan Kumar Shah — Portfolio
 
-> Aryan Kumar Shah is a BCA student (2026-2030) at Prajnanananda Institute of Technology & Management (PITM), MAKAUT, Kolkata, and an aspiring software developer. This portfolio lists 25+ projects (16 live sites), 35 certificates, and skills in Python, Java, C, C++, JavaScript, HTML, CSS, DSA, OOP, Git, GitHub, Linux and VS Code.
+> Aryan Kumar Shah is a BCA student (2026-2030) at Prajnanananda Institute of Technology & Management (PITM), MAKAUT, Kolkata, and an aspiring software developer. This portfolio lists 25+ projects (25 live sites), 35 certificates, and skills in Python, Java, C, C++, JavaScript, HTML, CSS, DSA, OOP, Git, GitHub, Linux and VS Code.
 
-Last updated: 1 Dec 2026
+Last updated: 2 Dec 2026
 
 ## Pages
 
@@ -12,11 +12,11 @@ Last updated: 1 Dec 2026
 
 ## Core projects (7)
 
-- [ContextHop](https://github.com/aryancodes-dev/contexthop) — Carry an AI chat to any other model. Python CLI + Magic Prompt. Also on [PyPI](https://pypi.org/project/contexthop/).
+- [ContextHop](https://aryancodes-dev.github.io/contexthop/) — Carry an AI chat to any other model. Python CLI + Magic Prompt. [GitHub](https://github.com/aryancodes-dev/contexthop). Also on [PyPI](https://pypi.org/project/contexthop/).
 - [DryRun](https://aryancodes-dev.github.io/dryrun/) — Paper-coding trainer for MAKAUT BCA C exams. [GitHub](https://github.com/aryancodes-dev/dryrun)
-- [CampusDesk](https://github.com/aryancodes-dev/campusdesk) — Student & marks manager in pure Java.
+- [CampusDesk](https://aryancodes-dev.github.io/campusdesk/) — Student & marks manager in pure Java. [GitHub](https://github.com/aryancodes-dev/campusdesk)
 - [NoticeBandhu](https://aryancodes-dev.github.io/noticebandhu/) — College notices in simple English, Bengali and Hindi. [GitHub](https://github.com/aryancodes-dev/noticebandhu)
-- [MyWorkProof](https://github.com/aryancodes-dev/myworkproof) — Code process report, local only.
+- [MyWorkProof](https://aryancodes-dev.github.io/myworkproof/) — Code process report, local only. [GitHub](https://github.com/aryancodes-dev/myworkproof)
 - [AI Coding Mentor](https://aryancodes-dev.github.io/ai-coding-mentor/) — Learn to code with an AI mentor: level test, guided paths, mock tests, verified certificates. [GitHub](https://github.com/aryancodes-dev/ai-coding-mentor)
 - [AI Campus OS](https://aryancodes-dev.github.io/ai-campus-os/) — One place for Indian college life: notices, notes, study plan, AI tutor, attendance. [GitHub](https://github.com/aryancodes-dev/ai-campus-os)
 
@@ -33,14 +33,14 @@ Last updated: 1 Dec 2026
 - [FixMyScreen](https://aryancodes-dev.github.io/fixmyscreen/) — Diagnose a screen problem and get guided fix steps. [GitHub](https://github.com/aryancodes-dev/fixmyscreen)
 - [Mochi](https://aryancodes-dev.github.io/simple-ai-chatbot/) — Bunny AI chatbot in the browser. [GitHub](https://github.com/aryancodes-dev/simple-ai-chatbot)
 - [Lofi PLAYBOOK](https://lofiplaybook.xyz/) — Midnight lofi music hub. [GitHub](https://github.com/aryancodes-dev/Lofi-PLAYBOOK)
-- [Pathfinder](https://github.com/aryancodes-dev/pathfinder) — Universal procedure finder for India.
-- [StudySOS](https://github.com/aryancodes-dev/studysos) — AI exam preparation platform.
+- [Pathfinder](https://aryancodes-dev.github.io/pathfinder/) — Universal procedure finder for India. [GitHub](https://github.com/aryancodes-dev/pathfinder)
+- [StudySOS](https://aryancodes-dev.github.io/studysos/) — AI exam preparation platform. [GitHub](https://github.com/aryancodes-dev/studysos)
 - [ReviseLens](https://github.com/aryancodes-dev/reviselens) — AR flashcards. [Devpost](https://devpost.com/software/reviselens)
 - [Lumora](https://aryancodes-dev.github.io/Lumora/) — Simple AI chatbot, no API key, works offline. [GitHub](https://github.com/aryancodes-dev/Lumora)
-- [Tic-Tac-Toe with AI](https://github.com/aryancodes-dev/tic-tac-toe-ai) — Unbeatable Minimax AI.
-- [Autocorrect](https://github.com/aryancodes-dev/autocorrect-tool) — Advanced autocorrect tool.
-- [Translator](https://github.com/aryancodes-dev/translator-app) — Translator app, 9 languages.
-- [Spam Email Classifier](https://github.com/aryancodes-dev/spam-email-classifier) — Spam score + reasons.
+- [Tic-Tac-Toe with AI](https://aryancodes-dev.github.io/tic-tac-toe-ai/) — Unbeatable Minimax AI. [GitHub](https://github.com/aryancodes-dev/tic-tac-toe-ai)
+- [Autocorrect](https://aryancodes-dev.github.io/autocorrect-tool/) — Advanced autocorrect tool. [GitHub](https://github.com/aryancodes-dev/autocorrect-tool)
+- [Translator](https://aryancodes-dev.github.io/translator-app/) — Translator app, 9 languages. [GitHub](https://github.com/aryancodes-dev/translator-app)
+- [Spam Email Classifier](https://aryancodes-dev.github.io/spam-email-classifier/) — Spam score + reasons. [GitHub](https://github.com/aryancodes-dev/spam-email-classifier)
 - [own-backend](https://own-backend-lw05.onrender.com/) — Own Node.js + Express + SQLite backend for the 7 apps, live on Render. [GitHub](https://github.com/aryancodes-dev/own-backend)
 
 ## In progress (repo not yet public — no link)

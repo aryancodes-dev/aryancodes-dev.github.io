@@ -259,3 +259,49 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 34px}
   .proj-card{padding:28px 22px}
   .edu-card{padding:24px 22px}
 }
+
+/* ============ v8.1 FIX (2 Dec 2026) — mobile-first fixes ============ */
+/* FAQ sits after Contact: a clear divider so the two sections never run together. */
+#faq{border-top:1px solid var(--line)}
+@media(max-width:760px){
+  /* 1. Left-edge breathing room on every phone size (was 18px at <=390px). */
+  .wrap{padding:0 22px}
+  section,[id]{scroll-margin-top:140px}
+  /* 2. Clean two-row mobile header: logo on its own row, links spread evenly
+        across the full width on a second row. Always blurred + bordered, so it
+        never looks like floating text. 132px top padding matches the taller nav. */
+  nav{background:rgba(10,12,17,.92);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
+  .nav-in{flex-direction:column;align-items:stretch;justify-content:center;height:auto;padding:10px 0 8px;gap:8px}
+  .logo{font-size:1rem}
+  .nav-links{display:flex;flex-wrap:nowrap;justify-content:space-between;width:100%;gap:6px;font-size:.95rem}
+  .nav-links a{display:flex;align-items:center;min-height:44px;padding:0 2px}
+  header,.page-head{padding-top:132px}
+  /* 3. Kill the scroll ghosting on phone: no fade/slide, no drifting blobs,
+        no floating photo, no card background shift. Text is fully visible at once. */
+  html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  .blob{animation:none !important}
+  .photo{animation:none}
+  .proj-card{animation:none}
+  .hero h1,.hero .role,.hero p.lead,.btns{animation:none}
+  /* 4. Project cards: roomy padding, full-width equal 48px buttons. */
+  .proj-card{padding:24px 20px}
+  .proj-links{width:100%}
+  .proj-links .btn{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;text-align:center}
+  .more-card .links .mini-btn{min-height:44px;display:inline-flex;align-items:center}
+  .mini-btn{min-height:44px}
+  /* 5. Hero on phone: smaller heading, full-width lead, 48px buttons. */
+  .hero h1{font-size:2.15rem}
+  .hero p.lead{max-width:none}
+  .btns .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+}
+/* Same no-ghosting rule for touch devices, whatever their width. */
+@media(pointer:coarse){
+  html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
+  .blob{animation:none !important}
+  .proj-card{animation:none}
+  .photo{animation:none}
+}
+@media(max-width:390px){
+  .wrap{padding:0 22px}
+  header,.page-head{padding-top:132px}
+}
