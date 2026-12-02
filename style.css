@@ -214,6 +214,23 @@ a.chip:hover{border-color:rgba(110,139,255,.55);transform:translateY(-1px);color
   letter-spacing:.14em;text-transform:uppercase;color:var(--acc);border:1px solid rgba(110,139,255,.4);
   background:var(--acc-soft);border-radius:999px;padding:4px 12px}
 .subhead{font-size:1.35rem;font-weight:700;letter-spacing:-.02em;margin:64px 0 6px}
+/* v8.2: skill level dots (restrained) + internship CTA box. */
+.skill-legend{color:var(--mut);font-size:.9rem;margin-top:14px}
+.skill-legend .dot{font-size:.7rem}
+.dot-tested{color:#3fb97c}
+.dot-mid{color:#e0a83c}
+.dot-learning{color:#8a94a6}
+.skill-card .chip{padding-left:26px;position:relative}
+.skill-card .chip::before{content:"";position:absolute;left:12px;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:50%;background:#8a94a6}
+.skill-card .chip.lvl-tested::before{background:#3fb97c}
+.skill-card .chip.lvl-mid::before{background:#e0a83c}
+.skill-card .chip.lvl-learning::before{background:#8a94a6}
+.stats-note{color:var(--mut);font-size:.9rem;margin-top:14px}
+.cta-box{margin-top:28px;border:1px solid rgba(110,139,255,.45);background:var(--acc-soft);border-radius:var(--r);padding:26px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cta-box h3{font-size:1.15rem;letter-spacing:-.01em}
+.cta-box p{color:var(--mut);font-size:.95rem;margin-top:6px;max-width:560px}
+.cta-box .btn{flex-shrink:0}
+
 /* v8: FAQ + live badges — dark panels only, normal flow, never white, never fixed. */
 .faq-list{margin-top:28px;display:grid;gap:14px}
 .faq-item{background:rgba(16,19,27,.82);border:1px solid var(--line);border-radius:var(--r);
@@ -304,4 +321,12 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 34px}
 @media(max-width:390px){
   .wrap{padding:0 22px}
   header,.page-head{padding-top:132px}
+}
+
+/* ============ v8.2 FIX — 320px phones ============ */
+@media(max-width:360px){
+  .wrap{padding:0 18px}
+  .hero h1{font-size:1.9rem}
+  .btns .btn,.proj-links .btn{width:100%}
+  .nav-links{font-size:.9rem}
 }

@@ -1,3 +1,71 @@
+# Portfolio v8.2 FIX — what was wrong and what changed
+
+**Date:** 2 Dec 2026 · **Base:** Portfolio v8.1 (built 2 Dec 2026) · **Live site:** https://aryancodes-dev.github.io/
+
+## The problem in one line
+
+An audit of the live portfolio found the numbers did not quite add up (the hero showed 35 with a "+" after it, while the FAQ said "35"), the strongest project was buried in the middle of the list, the AI Coding Mentor card listed only 5 paths while its own site advertises 8, the career objective was vague, skills had no honest levels, and there was no clear internship call to action. A recruiter notices each of those. v8.2 fixes all of them — with nothing invented.
+
+## 1. Counts — 35 is now exact everywhere
+- Hero stat showed 35 with a "+" suffix (data-target 35, data-suffix "+"); it is now plain "35" (data-suffix "") — 35 distinct certificates, so no "+" is honest. Verified: that string appears NOWHERE in this zip.
+- "25+ projects" stays (27 built projects, so "+" is honest) and "25 live sites" stays (exactly 25 Live Site buttons on projects.html, 7 on index.html — unchanged, no Live Site URL was touched).
+
+## 2. Flagship — AI Coding Mentor first
+- AI Coding Mentor is now the FIRST core card on index.html and projects.html (the other 6 keep their relative order), with a restrained "★ Flagship project" badge reusing the existing badge styling. It is the biggest, most complete project on the portfolio — it should be seen first.
+
+## 3. AI Coding Mentor card — 8 paths, not 5
+- Was: "guided paths in Python, C, Java, JavaScript and DSA". Now, matching the live AI Coding Mentor site: "8 guided paths — Python, C, C++, Java, JavaScript, DSA, SQL and Web Development, 8 lessons each — level test, predict-the-output trainer, playground, mock tests and verified certificates. 740 practice questions. No API key needed, ever." (740 = 525 trainer + 200 mock + 15 level-test, from Aryan's own records, 1 Dec 2026.) Same text on index.html, projects.html and llms.txt.
+
+## 4. Career objective — specific now
+- Was: a vague ambition about "top product and technology companies". Now: "I am looking for a software developer internship where I build real web apps and AI tools — full-stack web development in Python and JavaScript, with clean code and shipped live sites. I want to learn how a real product team ships, and earn my place in it."
+
+## 5. Internship CTA in Contact
+- New highlighted box at the TOP of the Contact section: "Available for internships — Software Developer Intern" + button "Email me about an internship" → mailto:aryankumarshah05@gmail.com?subject=Internship%20opportunity%20—%20Aryan%20Kumar%20Shah. All existing contact rows unchanged.
+
+## 6. Skill proficiency — honest levels, no percentages
+- New legend under "Technologies I work with": "● Project-tested — used in a shipped project · ● Intermediate — coursework + practice · ● Learning — currently studying". Each skill chip has a small coloured dot (green = Project-tested, amber = Intermediate, grey = Learning).
+- Project-tested: Python, Java, JavaScript, HTML5, CSS3, Responsive Design, Object-Oriented Programming, Git, GitHub, VS Code.
+- Intermediate: C, Data Structures, Algorithms, Problem Solving, Linux.
+- Learning: C++.
+- Basis: Project-tested = used in a shipped project on this portfolio; Intermediate = BCA coursework + daily practice; Learning = currently studying. No percentages anywhere — no invented numbers.
+
+## 7. Core project cards — rewritten problem-first (same 7 rewrites on index.html and projects.html)
+- ContextHop: problem (AI hits its limit, lose an hour re-explaining) → Python CLI + Magic Prompt → HANDOFF.md. PyPI v0.1.0 (25 Oct 2026) — pip install contexthop.
+- DryRun: C exams test paper-coding with no compiler → predict-the-output trainer — all 19 answers verified with gcc.
+- CampusDesk: marks on paper get lost, ranking takes hours → pure-Java manager, ranked lists, search, class stats, CSV save/reload, no external libraries.
+- NoticeBandhu: notices are long and confusing → parser to What / Last Date / Fees / Who Must Act in English, Bengali and Hindi, parent audio, WhatsApp-ready message.
+- MyWorkProof: teachers suspect AI-pasted assignments → local-only watcher, timestamped snapshots, 1-page growth report.
+- AI Coding Mentor: the 8-paths text from section 3.
+- AI Campus OS: college life scattered across apps and PDFs → one calm place (notices, notes, study plan, PYQs, AI tutor, flashcards, quizzes, attendance), guest mode, no account.
+- All chips, Live Site and GitHub buttons unchanged.
+
+## 8. Reels stat — clarified, not changed
+- Value stays "2 / day". Label is now "Daily reels on @aryancodes_dev" and a note under the stats (index.html) and in the projects page note says: "2 tricky-question reels every day — Instagram, YouTube, Facebook, X and Threads, @aryancodes_dev."
+
+## 9. Certificates page — no change needed
+- All 7 featured cards already show the issuing organisation and the date, and every date matches Aryan's records (Oracle Agentic AI 98% — 20 Nov 2026; Oracle AI Database 100% — 24 Nov 2026; freeCodeCamp Python 94% — 11 Nov 2026; Microsoft C# 76/80 — 9 Nov 2026; Harvard CS50P — 2026; OpenAI Codex — 22 Nov 2026; AWS Generative AI — 18 Nov 2026). Nothing was added and certificates.html is NOT in this zip.
+
+## 10. 320px phones — own layout rules
+- New `@media(max-width:360px)`: wrap padding 0 18px, hero h1 1.9rem, buttons full-width, nav links .9rem. (375px and 768px were already covered by the ≤760px rules — verified, not duplicated.)
+
+## 11. Technical checks run (2 Dec 2026)
+- `node --check app.js` passes. The shared app.js already guards nulls (year, nav, progress bar, glow, certificate filters) on pages that do not have those elements — no change needed, so app.js is NOT in this zip.
+- Social links verified exact in the HTML: LinkedIn https://www.linkedin.com/in/aryan-kumar-shah-933222443, YouTube https://www.youtube.com/@aryancodes_dev, X https://x.com/aryancodes_dev, email mailto:aryankumarshah05@gmail.com.
+- og:image stays https://aryancodes-dev.github.io/aryan-kumar-shah.jpg (already live in the repo, NOT in this zip).
+- Grep for exposed personal info (home address, phone number, hometown, PIN code, birth date): NONE found in any file in this zip.
+- Accessibility: lang="en", title, viewport on all pages; hero img has alt text; nav links are real `<a>` elements; FAQ uses `<details>`; no real gaps found, nothing added.
+- No new heavy assets, no new external scripts. No Live Site URL changed.
+
+## What was deliberately NOT done — and why
+- **No screenshots added.** The audit asked for real screenshots of each project. Adding screenshots would mean new image files, a heavier page, and screenshots that go stale the moment a project changes. The Live Site button IS the demo — a recruiter opens the real, working app in one tap, which is stronger evidence than a picture of it.
+- **No certificate verification links added.** None are verified. Inventing a verification URL would be exactly the kind of fake link that breaks trust — the certificates page already links every certificate to its real file on this site.
+- **No skill percentages.** Percentages would be invented numbers. The dot levels above are honest and checkable against the projects on this page.
+
+## How to upload (phone)
+Replace ONLY the files in this zip on GitHub (`aryancodes-dev.github.io`, branch `main`). Do NOT re-upload `certificates/` or `aryan-kumar-shah.jpg`. Full steps are in README.md. After uploading, hard-refresh on the phone to beat the cache.
+
+---
+
 # Portfolio v8.1 FIX — what was wrong and what changed
 
 **Date:** 2 Dec 2026 · **Base:** Portfolio v8 (live since 2 Dec 2026) · **Live site:** https://aryancodes-dev.github.io/

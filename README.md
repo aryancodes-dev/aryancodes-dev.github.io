@@ -7,7 +7,7 @@
 [![Live Site](https://img.shields.io/badge/Live-aryancodes--dev.github.io-0B1220?style=for-the-badge)](https://aryancodes-dev.github.io/)
 [![GitHub](https://img.shields.io/badge/GitHub-aryancodes--dev-181717?style=for-the-badge&logo=github)](https://github.com/aryancodes-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aryan_Kumar_Shah-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aryan-kumar-shah-933222443)
-[![Version](https://img.shields.io/badge/Version-v8.1_FIXED-3fb97c?style=for-the-badge)](https://aryancodes-dev.github.io/)
+[![Version](https://img.shields.io/badge/Version-v8.2_FIXED-3fb97c?style=for-the-badge)](https://aryancodes-dev.github.io/)
 [![Updated](https://img.shields.io/badge/Updated-2_Dec_2026-6e8bff?style=for-the-badge)](https://aryancodes-dev.github.io/)
 
 **Live site:** https://aryancodes-dev.github.io/
@@ -22,7 +22,7 @@ My personal portfolio website — short, fast, and beautiful. The home page is s
 
 | Page | What is on it |
 |:---|:---|
-| `index.html` | Hero with my real photo, About, Skills, 7 core projects, stats (35 certificates · 25+ projects · 25 live sites), Contact, dark FAQ |
+| `index.html` | Hero with my real photo, About, Skills, 7 core projects (AI Coding Mentor first — ★ Flagship), stats (35 certificates · 25+ projects · 25 live sites), Contact with internship CTA, dark FAQ |
 | `certificates.html` | **35 certificates** — every certificate file stored in `certificates/`, tap to open / download |
 | `projects.html` | 7 core projects + 20 more projects + in-progress work (no dead links) + coming next |
 | `style.css` | The one shared stylesheet for all 3 pages |
@@ -33,6 +33,10 @@ My personal portfolio website — short, fast, and beautiful. The home page is s
 | `certificates/` | **43 real files (159 MB) — already on GitHub, NOT in this zip** |
 
 ---
+
+## 🆕 What v8.2 FIXED (2 Dec 2026)
+
+Full list in [`FIXES.md`](FIXES.md). Short version: certificates count is now exactly **35** (no "+") everywhere; AI Coding Mentor is first with a ★ Flagship badge and its real 8 paths; every core project description is rewritten problem-first; the career objective is now a specific internship objective; skills show honest levels (Project-tested / Intermediate / Learning — no percentages); Contact has an "Available for internships" box with an email button; 320px phones get their own layout rules. No screenshots were faked and no certificate verification links were invented — the Live Site button IS the demo.
 
 ## 🖼️ Favicon — please read this
 
@@ -83,7 +87,10 @@ What did **not** change: ReviseLens stays Devpost + GitHub only (no live site). 
 - [ ] Phone: text has clear space on the left and right — nothing touches the edge
 - [ ] Phone: nav shows your name on the top row, links spread out on the second row
 - [ ] Phone: scroll fast — no text looks faint, overlapping or half-visible
-- [ ] Home: stats say **35+ certificates · 25+ projects · 25 live sites**
+- [ ] Home: stats say **35 certificates · 25+ projects · 25 live sites** (no "+" after 35)
+- [ ] Home: AI Coding Mentor is the FIRST project card, with a ★ Flagship project badge
+- [ ] Home: Contact has an "Available for internships" box with an email button
+- [ ] Home: skill chips have a small coloured dot and a legend line above them
 - [ ] Home: Contact comes before FAQ, with a line between them
 - [ ] Projects: MyWorkProof, CampusDesk, ContextHop, Pathfinder, StudySOS, Tic-Tac-Toe, Autocorrect, Translator, Spam Email Classifier all have Live Site buttons that open
 - [ ] Projects: GHOSTLINE / C9 SKY CLUTCH / EditPop have **no** link — only "Repo not yet public"
@@ -116,7 +123,7 @@ Plus 20 HackerRank, 3 Kaggle, 2 Claude Academy, Be10x, 2 QuizOff and 2 Forage ce
 | **Short home page** | Hero, About, Skills, 7 core projects, stats, Contact, FAQ — nothing else |
 | **Certificates page** | Top certificates with scores, HackerRank group, Kaggle, AI & Cloud, QuizOff, Forage — every card links to its own file in `certificates/` |
 | **Projects page** | 7 core + 20 more projects + in-progress (no dead links) + 1 coming next |
-| **Animated counters** | 35+ certificates, 25+ projects, 25 live sites, 2 reels / day (desktop only — on phones the final numbers show at once) |
+| **Animated counters** | 35 certificates, 25+ projects, 25 live sites, 2 reels / day (desktop only — on phones the final numbers show at once) |
 | **Certificate filters** | All / Oracle / HackerRank / AI & Cloud / Learning |
 | **Beautiful animations** | Aurora background, drifting blobs, grid, scroll reveal, hover lift, gradient lines — restrained, Google / Microsoft-grade style |
 | **Blank-page bug fixed** | Content is visible by default; JavaScript only hides it and reveals it on scroll, with a 1.5-second fallback that forces everything visible — a JavaScript failure can never leave a blank page |

@@ -12,12 +12,12 @@ Last updated: 2 Dec 2026
 
 ## Core projects (7)
 
-- [ContextHop](https://aryancodes-dev.github.io/contexthop/) — Carry an AI chat to any other model. Python CLI + Magic Prompt. [GitHub](https://github.com/aryancodes-dev/contexthop). Also on [PyPI](https://pypi.org/project/contexthop/).
+- [ContextHop](https://aryancodes-dev.github.io/contexthop/) — Carry an AI chat to any other model. Python CLI + Magic Prompt. PyPI v0.1.0 (25 Oct 2026) — pip install contexthop. [GitHub](https://github.com/aryancodes-dev/contexthop). Also on [PyPI](https://pypi.org/project/contexthop/).
 - [DryRun](https://aryancodes-dev.github.io/dryrun/) — Paper-coding trainer for MAKAUT BCA C exams. [GitHub](https://github.com/aryancodes-dev/dryrun)
 - [CampusDesk](https://aryancodes-dev.github.io/campusdesk/) — Student & marks manager in pure Java. [GitHub](https://github.com/aryancodes-dev/campusdesk)
 - [NoticeBandhu](https://aryancodes-dev.github.io/noticebandhu/) — College notices in simple English, Bengali and Hindi. [GitHub](https://github.com/aryancodes-dev/noticebandhu)
 - [MyWorkProof](https://aryancodes-dev.github.io/myworkproof/) — Code process report, local only. [GitHub](https://github.com/aryancodes-dev/myworkproof)
-- [AI Coding Mentor](https://aryancodes-dev.github.io/ai-coding-mentor/) — Learn to code with an AI mentor: level test, guided paths, mock tests, verified certificates. [GitHub](https://github.com/aryancodes-dev/ai-coding-mentor)
+- [AI Coding Mentor](https://aryancodes-dev.github.io/ai-coding-mentor/) — Learn to code with an AI mentor: 8 guided paths — Python, C, C++, Java, JavaScript, DSA, SQL and Web Development, 8 lessons each — level test, predict-the-output trainer, playground, mock tests and verified certificates. 740 practice questions. [GitHub](https://github.com/aryancodes-dev/ai-coding-mentor)
 - [AI Campus OS](https://aryancodes-dev.github.io/ai-campus-os/) — One place for Indian college life: notices, notes, study plan, AI tutor, attendance. [GitHub](https://github.com/aryancodes-dev/ai-campus-os)
 
 ## More live projects
