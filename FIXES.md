@@ -222,3 +222,20 @@ Replace ONLY the files in this zip on GitHub (`aryancodes-dev.github.io`, branch
 `main`). Do NOT re-upload `certificates/` (159 MB, already live) or
 `aryan-kumar-shah.jpg`. Full steps are in README.md. After uploading,
 hard-refresh on the phone to beat the cache.
+
+---
+
+# v8.3 FIX — Mobile nav overflow (2 Dec 2026)
+
+**The bug (from Aryan's phone screenshot, 2 Dec 08:09 IST):** on mobile the nav links sat in ONE row wider than the screen — "About" was cut off on the left edge and "Contact" ran off the right edge. Desktop was fine.
+
+**Root cause found in the live style.css:** the v8.1 mobile rule said `.nav-links{flex-wrap:nowrap}` — all 5 links were forced into one row that is wider than any phone. The earlier v8 rule said `flex-wrap:wrap`, but the later v8.1 rule overrode it (later CSS wins).
+
+**Fix (style.css only):**
+- `.nav-links` on phones is now `flex-wrap:wrap; justify-content:flex-start; width:100%; max-width:100%; gap:6px 20px; font-size:.9rem` — links wrap to two rows, left-aligned, nothing cut off. Checked by width: at 390px the first row holds About + Skills + Certificates + Projects (299px of 346px available), Contact on the second row; at 320px the same, first row 269px of 284px. No overflow at 320 / 360 / 390px.
+- Each link keeps `white-space:nowrap` (its own text never breaks) and min-height 44px.
+- At ≤360px: font .85rem, gap 6px 14px.
+- Page top padding raised 132px → 150px at ≤760px (scroll-margin 160px) because the two-row nav is taller — the hero can never sit under the nav.
+- Nav keeps its blurred dark background + bottom border on mobile, so it always looks like a bar, never floating text.
+
+**To upload:** replace ONLY `style.css` in repo `aryancodes-dev.github.io`, branch `main`, then hard-refresh on your phone. Nothing else changed in v8.3 — v8.2's index.html / projects.html / llms.txt are already live.

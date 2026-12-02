@@ -283,16 +283,21 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 34px}
 @media(max-width:760px){
   /* 1. Left-edge breathing room on every phone size (was 18px at <=390px). */
   .wrap{padding:0 22px}
-  section,[id]{scroll-margin-top:140px}
-  /* 2. Clean two-row mobile header: logo on its own row, links spread evenly
-        across the full width on a second row. Always blurred + bordered, so it
-        never looks like floating text. 132px top padding matches the taller nav. */
+  /* scroll-margin is set below (160px) to match the taller two-row nav. */
+  /* 2. Clean two-row mobile header: logo on its own row, links on a second row.
+        v8.3 FIX: the old rule said flex-wrap:nowrap, so all 5 links were forced
+        into ONE row wider than the phone — "About" was cut off on the left and
+        "Contact" ran off the right edge (see Aryan's 2 Dec 08:09 screenshot).
+        Now the links WRAP to two rows (About / Skills / Certificates, then
+        Projects / Contact), left-aligned, nothing cut off. Nav is taller now,
+        so the page top padding is 150px to match it. */
   nav{background:rgba(10,12,17,.92);backdrop-filter:blur(12px);border-bottom-color:var(--line)}
   .nav-in{flex-direction:column;align-items:stretch;justify-content:center;height:auto;padding:10px 0 8px;gap:8px}
   .logo{font-size:1rem}
-  .nav-links{display:flex;flex-wrap:nowrap;justify-content:space-between;width:100%;gap:6px;font-size:.95rem}
-  .nav-links a{display:flex;align-items:center;min-height:44px;padding:0 2px}
-  header,.page-head{padding-top:132px}
+  .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-start;width:100%;max-width:100%;gap:6px 20px;font-size:.9rem}
+  .nav-links a{display:flex;align-items:center;min-height:44px;padding:0 2px;white-space:nowrap}
+  header,.page-head{padding-top:150px}
+  section,[id]{scroll-margin-top:160px}
   /* 3. Kill the scroll ghosting on phone: no fade/slide, no drifting blobs,
         no floating photo, no card background shift. Text is fully visible at once. */
   html.js .reveal{opacity:1 !important;transform:none !important;transition:none !important}
@@ -328,5 +333,5 @@ footer{margin-top:96px;border-top:1px solid var(--line);padding:28px 0 34px}
   .wrap{padding:0 18px}
   .hero h1{font-size:1.9rem}
   .btns .btn,.proj-links .btn{width:100%}
-  .nav-links{font-size:.9rem}
+  .nav-links{font-size:.85rem;gap:6px 14px}
 }
